@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Data Obat - Mobile Friendly</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #eef2f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 22px;
+            color: #333;
+        }
+
+        .input-card {
+            background: #fafafa;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .input-card label {
+            font-weight: 600;
+            display: block;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        .input-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #bbb;
+            font-size: 15px;
+        }
+
+        /* Tombol */
+        .buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            flex: 1;
+        }
+
+        #simpan {
+            background: #007bff;
+            color: #fff;
+        }
+
+        #cetak {
+            background: #28a745;
+            color: #fff;
+        }
+
+        #saveImg {
+            background: #ff9800;
+            color: #fff;
+            display: none;
+        }
+
+        /* Tanggal */
+        #tanggal {
+            font-weight: bold;
+            margin-top: 20px;
+            padding: 10px 0;
+            color: #555;
+            font-size: 16px;
+        }
+
+        /* Tabel */
+        table {
+            width: 100%;
+            margin-top: 15px;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #ccc;
+        }
+
+        th {
+            background: #f0f0f0;
+            padding: 12px;
+            font-size: 15px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px;
+            font-size: 15px;
+        }
+
+        /* RESPONSIVE HP */
+        @media (max-width: 600px) {
+            .input-row {
+                grid-template-columns: 1fr;
+            }
+
+            button {
+                flex: 100%;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            td,
+            th {
+                font-size: 14px;
+            }
+        }
+    </style>
+
+    <!-- Library save screenshot -->
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Form Input Data Obat</h2>
+
+       <!-- INPUT OBAT -->
+<div class="input-card"><label>Mersi 1 mg</label><div class="input-row">
+<input type="number" id="mersi1" placeholder="Jumlah Box">
+<input type="number" id="harga_mersi1" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Mersi 0.5 mg</label><div class="input-row">
+<input type="number" id="mersi05" placeholder="Jumlah Box">
+<input type="number" id="harga_mersi05" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>KF 1 mg</label><div class="input-row">
+<input type="number" id="kf1" placeholder="Jumlah Box">
+<input type="number" id="harga_kf1" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>KF 0.5 mg</label><div class="input-row">
+<input type="number" id="kf05" placeholder="Jumlah Box">
+<input type="number" id="harga_kf05" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>OTTO 1 mg</label><div class="input-row">
+<input type="number" id="otto1" placeholder="Jumlah Box">
+<input type="number" id="harga_otto1" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>OTTO 0.5 mg</label><div class="input-row">
+<input type="number" id="otto05" placeholder="Jumlah Box">
+<input type="number" id="harga_otto05" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Dexa 1 mg</label><div class="input-row">
+<input type="number" id="dexa1" placeholder="Jumlah Box">
+<input type="number" id="harga_dexa1" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Dexa 0.5 mg</label><div class="input-row">
+<input type="number" id="dexa05" placeholder="Jumlah Box">
+<input type="number" id="harga_dexa05" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Camlet 1 mg</label><div class="input-row">
+<input type="number" id="camlet1" placeholder="Jumlah Box">
+<input type="number" id="harga_camlet1" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Camlet 0.5 mg</label><div class="input-row">
+<input type="number" id="camlet05" placeholder="Jumlah Box">
+<input type="number" id="harga_camlet05" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Zypras 1 mg</label><div class="input-row">
+<input type="number" id="zypras1" placeholder="Jumlah Box">
+<input type="number" id="harga_zypras1" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Zypras 0.5 mg</label><div class="input-row">
+<input type="number" id="zypras05" placeholder="Jumlah Box">
+<input type="number" id="harga_zypras05" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Frixitas 1 mg</label><div class="input-row">
+<input type="number" id="frixitas1" placeholder="Jumlah Box">
+<input type="number" id="harga_frixitas1" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Frixitas 0.5 mg</label><div class="input-row">
+<input type="number" id="frixitas05" placeholder="Jumlah Box">
+<input type="number" id="harga_frixitas05" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Euforis</label><div class="input-row">
+<input type="number" id="euforis" placeholder="Jumlah Box">
+<input type="number" id="harga_euforis" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Riklona</label><div class="input-row">
+<input type="number" id="riklona" placeholder="Jumlah Box">
+<input type="number" id="harga_riklona" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Merlowpam</label><div class="input-row">
+<input type="number" id="merlowpam" placeholder="Jumlah Box">
+<input type="number" id="harga_merlowpam" placeholder="Harga / Box"></div></div>
+
+<div class="input-card"><label>Valdimex</label><div class="input-row">
+<input type="number" id="valdimex" placeholder="Jumlah Box">
+<input type="number" id="harga_valdimex" placeholder="Harga / Box"></div></div>
+
+
+        <!-- BUTTONS -->
+        <div class="buttons">
+            <button id="simpan">Simpan</button>
+            <button id="cetak">Cetak</button>
+            <button id="saveImg">Save Gambar</button>
+        </div>
+
+
+        <!-- AREA CETAK -->
+        <div id="areaCetak">
+
+            <div id="tanggal" style="display:none;"></div>
+
+            <table id="tabelHasil" style="display:none;">
+                <thead>
+                    <tr>
+                        <th>Nama Obat</th>
+                        <th>Jumlah Box</th>
+                        <th>Harga Per Box</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+
+        </div>
+    </div>
+
+
+    <script>
+        // SIMPAN DATA
+        document.getElementById("simpan").onclick = function () {
+           let data = [
+    { nama: "Mersi 1 mg", jumlah: mersi1.value, harga: harga_mersi1.value },
+    { nama: "Mersi 0.5 mg", jumlah: mersi05.value, harga: harga_mersi05.value },
+    { nama: "KF 1 mg", jumlah: kf1.value, harga: harga_kf1.value },
+    { nama: "KF 0.5 mg", jumlah: kf05.value, harga: harga_kf05.value },
+    { nama: "OTTO 1 mg", jumlah: otto1.value, harga: harga_otto1.value },
+    { nama: "OTTO 0.5 mg", jumlah: otto05.value, harga: harga_otto05.value },
+    { nama: "Dexa 1 mg", jumlah: dexa1.value, harga: harga_dexa1.value },
+    { nama: "Dexa 0.5 mg", jumlah: dexa05.value, harga: harga_dexa05.value },
+    { nama: "Camlet 1 mg", jumlah: camlet1.value, harga: harga_camlet1.value },
+    { nama: "Camlet 0.5 mg", jumlah: camlet05.value, harga: harga_camlet05.value },
+    { nama: "Zypras 1 mg", jumlah: zypras1.value, harga: harga_zypras1.value },
+    { nama: "Zypras 0.5 mg", jumlah: zypras05.value, harga: harga_zypras05.value },
+    { nama: "Frixitas 1 mg", jumlah: frixitas1.value, harga: harga_frixitas1.value },
+    { nama: "Frixitas 0.5 mg", jumlah: frixitas05.value, harga: harga_frixitas05.value },
+    { nama: "Euforis", jumlah: euforis.value, harga: harga_euforis.value },
+    { nama: "Riklona", jumlah: riklona.value, harga: harga_riklona.value },
+    { nama: "Merlowpam", jumlah: merlowpam.value, harga: harga_merlowpam.value },
+    { nama: "Valdimex", jumlah: valdimex.value, harga: harga_valdimex.value }
+];
+
+
+            let tbody = document.querySelector("#tabelHasil tbody");
+            tbody.innerHTML = "";
+
+            data.forEach(item => {
+                if (item.jumlah !== "" && item.harga !== "") {
+                    tbody.innerHTML += `
+                <tr>
+                    <td>${item.nama}</td>
+                    <td>${item.jumlah}</td>
+                    <td>Rp ${parseInt(item.harga).toLocaleString()}</td>
+                </tr>`;
+                }
+            });
+
+            document.getElementById("tabelHasil").style.display = "table";
+
+            // tampilkan tanggal
+            let today = new Date();
+            let tgl = today.toLocaleDateString("id-ID", {
+                day: "2-digit",
+                month: "long",
+                year: "numeric"
+            });
+
+            document.getElementById("tanggal").innerHTML = "Tanggal: " + tgl;
+            document.getElementById("tanggal").style.display = "block";
+
+            document.getElementById("saveImg").style.display = "flex";
+        };
+
+        // CETAK
+        document.getElementById("cetak").onclick = function () {
+            window.print();
+        };
+
+        // SAVE GAMBAR (JPG ASLI)
+        document.getElementById("saveImg").onclick = function () {
+            html2canvas(document.querySelector("#areaCetak"), {
+                backgroundColor: "#ffffff"
+            }).then(canvas => {
+
+                // canvas H2C hasil PNG
+                const imgPNG = canvas.toDataURL("image/png");
+
+                // Buat canvas baru untuk ubah ke JPEG
+                const canvasJPG = document.createElement("canvas");
+                const ctx = canvasJPG.getContext("2d");
+
+                canvasJPG.width = canvas.width;
+                canvasJPG.height = canvas.height;
+
+                // Gambar PNG ke canvas baru
+                const img = new Image();
+                img.onload = function () {
+                    ctx.fillStyle = "#ffffff"; // background putih
+                    ctx.fillRect(0, 0, canvasJPG.width, canvasJPG.height);
+                    ctx.drawImage(img, 0, 0);
+
+                    // Convert ke JPEG
+                    const jpegURL = canvasJPG.toDataURL("image/jpeg", 0.95);
+
+                    // Download
+                    const link = document.createElement("a");
+                    link.download = "data-obat.jpg";
+                    link.href = jpegURL;
+                    link.click();
+                };
+
+                img.src = imgPNG;
+            });
+        };
+
+    </script>
+
+</body>
+
+</html>
